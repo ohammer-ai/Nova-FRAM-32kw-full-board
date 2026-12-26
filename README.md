@@ -1,15 +1,14 @@
 # Nova-FRAM-32kw-full-board
 
-## UPDATE! DON'T BUILD THIS BOARD, IT DOESN'T WORK!
+## NOTE! REVISION 2!
 
-I thought it worked, because you can deposit and read back numbers from the front panel switches, but when it tries to execute instructions it
-behaves erratically. The problem is due to excessive noise on the INHIBIT signal from the CPU. Working on it - I may have to add a buffer or something.
+This is revision 2 of the board. The schematic is known to be good - I have a working board based on it. However, the PCB layout has not yet been tested. I have found that the board is very sensitive to noise, and I hope this PCB is better than the last one. I have a Revision 2 board in production, so we will see.
 
 ---
 
 Schematics and PCB for a 32 kw FRAM board, Nova 800/1200 series. EasyEDA project, Gerber production files, and PDF schematic. Use ideally 1.4 mm board thickness. 1.2 mm will also probably work (does for me), while 1.6 mm is probably too thick. Produce with ENIG, and gold fingers.
 
-Jumper settings:
+### Jumper settings
 
 For 32 kw operation, do not install any jumpers on H1 nor H2.
 
@@ -17,7 +16,11 @@ For 16 kw operation, do not install any jumper on H2. On H1, install the A1# (A1
 
 For 8 kw operation, install jumpers on both H1 and H2. Select the combination of A1 and A2 for the desired 8 kw block within the 32 kw address space. E.g. inserting the jumpers A1 (A1=1) and A2# (A2=0) will select the 16-24 kw range.
 
-Parts:
+### Design notes
+
+The design is for a large part a copy of the bus interface logic of the Nova 8 kw core board, coupled to FRAM via some glue logic. Unobtainable vintage TTL has been replaced with standard 74LS series. The number of chips looks excessive, but is necessary because of the three-part Nova 800/1200 bus (MEM, MBO and DATA), multiplexed data/address bus, and the Memory Buffer which is used by many CPU operations even without memory access.
+
+### Parts
 
 U1-U4:   74LS155 (4x)
 
@@ -29,7 +32,7 @@ U21-U22: 74LS373 (2x)
 
 U23:     74LS122
 
-U24:     74LS04
+U24+U38: 74LS04
 
 U25+U37: 74LS08  (2x)
 
@@ -54,5 +57,7 @@ C25-C32: 10 uF (8x)
 R1-R7, R9-R10: 10 kOhm (9x)
 
 R8:    470 Ohm
+
+R11:   5.6 kOhm
 
 2x3-pin headers for jumpers
