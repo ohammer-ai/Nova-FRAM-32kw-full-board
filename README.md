@@ -6,7 +6,7 @@ This is revision 2 of the board. The schematic is known to be good - I have a wo
 
 ---
 
-Schematics and PCB for a 32 kw FRAM board, Nova 800/1200 series. EasyEDA project, Gerber production files, and PDF schematic. Use ideally 1.4 mm board thickness. 1.2 mm will also probably work (does for me), while 1.6 mm is probably too thick. Produce with ENIG, and gold fingers.
+Schematics and PCB for a 32 kw FRAM board, Nova 800/1200 series (only tested for Nova 800). EasyEDA project, Gerber production files, and PDF schematic. Use ideally 1.4 mm board thickness. 1.2 mm will also probably work (does for me), while 1.6 mm is probably too thick. Produce with ENIG, and gold fingers.
 
 ### Jumper settings
 
