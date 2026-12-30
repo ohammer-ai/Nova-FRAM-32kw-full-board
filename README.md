@@ -1,12 +1,10 @@
 # Nova-FRAM-32kw-full-board
 
+Schematics and PCB for a 32 kw FRAM board, Nova 800/1200 series (only tested for Nova 800). EasyEDA project, Gerber production files, and PDF schematic. Use ideally 1.4 mm board thickness. 1.2 mm will also probably work (does for me), while 1.6 mm is probably too thick. Produce with ENIG, and gold fingers.
+
 ## NOTE! REVISION 2!
 
 This is revision 2 of the board. The schematic is known to be good - I have a working board based on it. However, the PCB layout has not yet been tested. I have found that the board is very sensitive to noise, and I hope this PCB is better than the last one. I have a Revision 2 board in production, so we will see.
-
----
-
-Schematics and PCB for a 32 kw FRAM board, Nova 800/1200 series (only tested for Nova 800). EasyEDA project, Gerber production files, and PDF schematic. Use ideally 1.4 mm board thickness. 1.2 mm will also probably work (does for me), while 1.6 mm is probably too thick. Produce with ENIG, and gold fingers.
 
 ### Jumper settings
 
@@ -18,7 +16,7 @@ For 8 kw operation, install jumpers on both H1 and H2. Select the combination of
 
 ### Design notes
 
-The design is for a large part a copy of the bus interface logic of the Nova 8 kw core board, coupled to FRAM via some glue logic. Unobtainable vintage TTL has been replaced with standard 74LS series. The number of chips looks excessive, but is necessary because of the three-part Nova 800/1200 bus (MEM, MBO and DATA), multiplexed data/address bus, and the Memory Buffer which is used by many CPU operations even without memory access.
+The design is largely a copy of the bus interface logic of the Nova 800/1200 8kw core board, coupled to FRAM via some glue logic. Unobtainable vintage TTL has been replaced with standard 74LS series. The number of chips looks excessive, but is necessary because of the three-part Nova 800/1200 bus (MEM, MBO and DATA), multiplexed data/address bus, and the Memory Buffer which is used by many CPU operations even without memory access.
 
 ### Parts
 
