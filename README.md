@@ -20,7 +20,7 @@ The design is largely a copy of the bus interface logic of the Nova 800/1200 8kw
 
 ### Parts
 
-U1-U4:   74LS155 (4x)
+U1-U4:   74LS158 (4x)
 
 U5-U12:  74LS38  (8x)
 
